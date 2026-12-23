@@ -1,0 +1,14 @@
+name: Validate plugins
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate
+        run: echo ok

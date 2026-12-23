@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/env-snapshot.mjs"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/env-snapshot.mjs"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "env-snapshot"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "liquid-plugin",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prevalidate": "node scripts/env-snapshot.mjs --label=prevalidate",
+    "validate": "node scripts/validate-plugins.mjs",
+    "package:openai": "python3 scripts/package-openai.py",
+    "sync:openai-tools": "node scripts/openai-tools.mjs",
+    "sync:skills": "node scripts/sync-skills.mjs",
+    "package:claude-skills": "node scripts/package-claude-skills.mjs",
+    "sync:muse-paper-only": "node scripts/sync-muse-paper-only.mjs",
+    "pretest": "node scripts/env-snapshot.mjs --label=pretest",
+    "test": "node --test test/*.test.mjs",
+    "snapshot": "node scripts/env-snapshot.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.9.1"
+  }
+}
